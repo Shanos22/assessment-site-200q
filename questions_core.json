@@ -1,0 +1,5586 @@
+{
+  "title": "Relationship & Dynamics Assessment (200Q)",
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "Q1",
+      "type": "single",
+      "text": "Are you 18 years or older?",
+      "options": [
+        {
+          "value": "yes",
+          "label": "Yes"
+        },
+        {
+          "value": "no",
+          "label": "No"
+        }
+      ]
+    },
+    {
+      "id": "Q2",
+      "type": "single",
+      "text": "This survey is for consensual adult relationships only. Does that apply to you?",
+      "options": [
+        {
+          "value": "yes",
+          "label": "Yes"
+        },
+        {
+          "value": "no",
+          "label": "No"
+        }
+      ]
+    },
+    {
+      "id": "Q3",
+      "type": "single",
+      "text": "I feel safe to answer honestly without fear of consequences.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q4",
+      "type": "single",
+      "text": "If any question feels unsafe, I will skip it.",
+      "options": [
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "skip",
+          "label": "I may skip questions"
+        }
+      ]
+    },
+    {
+      "id": "Q5",
+      "type": "single",
+      "text": "Relationship status with your primary partner:",
+      "options": [
+        {
+          "value": "married",
+          "label": "Married"
+        },
+        {
+          "value": "committed",
+          "label": "Long-term committed"
+        },
+        {
+          "value": "dating",
+          "label": "Dating"
+        },
+        {
+          "value": "open",
+          "label": "Open relationship"
+        },
+        {
+          "value": "complicated",
+          "label": "It’s complicated/on-off"
+        },
+        {
+          "value": "other",
+          "label": "Other"
+        }
+      ]
+    },
+    {
+      "id": "Q6",
+      "type": "single",
+      "text": "How long have you been with your primary partner?",
+      "options": [
+        {
+          "value": "under_1y",
+          "label": "Under 1 year"
+        },
+        {
+          "value": "1_3y",
+          "label": "1–3 years"
+        },
+        {
+          "value": "3_7y",
+          "label": "3–7 years"
+        },
+        {
+          "value": "7_15y",
+          "label": "7–15 years"
+        },
+        {
+          "value": "15_plus",
+          "label": "15+ years"
+        }
+      ]
+    },
+    {
+      "id": "Q7",
+      "type": "single",
+      "text": "Overall relationship satisfaction (outside kink):",
+      "options": [
+        {
+          "value": "very_low",
+          "label": "Very low"
+        },
+        {
+          "value": "low",
+          "label": "Low"
+        },
+        {
+          "value": "mixed",
+          "label": "Mixed"
+        },
+        {
+          "value": "high",
+          "label": "High"
+        },
+        {
+          "value": "very_high",
+          "label": "Very high"
+        }
+      ]
+    },
+    {
+      "id": "Q8",
+      "type": "single",
+      "text": "Trust in your primary partner is:",
+      "options": [
+        {
+          "value": "very_low",
+          "label": "Very low"
+        },
+        {
+          "value": "low",
+          "label": "Low"
+        },
+        {
+          "value": "mixed",
+          "label": "Mixed"
+        },
+        {
+          "value": "high",
+          "label": "High"
+        },
+        {
+          "value": "very_high",
+          "label": "Very high"
+        }
+      ]
+    },
+    {
+      "id": "Q9",
+      "type": "single",
+      "text": "Emotional closeness with your partner is:",
+      "options": [
+        {
+          "value": "very_low",
+          "label": "Very low"
+        },
+        {
+          "value": "low",
+          "label": "Low"
+        },
+        {
+          "value": "mixed",
+          "label": "Mixed"
+        },
+        {
+          "value": "high",
+          "label": "High"
+        },
+        {
+          "value": "very_high",
+          "label": "Very high"
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "type": "single",
+      "text": "We repair well after conflict (apology, accountability, reconnection).",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "type": "single",
+      "text": "How often do unresolved conflicts repeat?",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "very_often",
+          "label": "Very often"
+        }
+      ]
+    },
+    {
+      "id": "Q12",
+      "type": "single",
+      "text": "Our typical conflict pattern:",
+      "options": [
+        {
+          "value": "avoid",
+          "label": "Avoid/stonewall"
+        },
+        {
+          "value": "escalate",
+          "label": "Escalates quickly"
+        },
+        {
+          "value": "cycle",
+          "label": "Same fight repeats"
+        },
+        {
+          "value": "productive",
+          "label": "Generally productive"
+        },
+        {
+          "value": "varies",
+          "label": "Varies"
+        }
+      ]
+    },
+    {
+      "id": "Q13",
+      "type": "single",
+      "text": "I feel appreciated and valued by my partner.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q14",
+      "type": "single",
+      "text": "I respect my partner as a person.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q15",
+      "type": "single",
+      "text": "I feel emotionally lonely in the relationship.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q16",
+      "type": "single",
+      "text": "I worry about the long‑term future of the relationship.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q17",
+      "type": "single",
+      "text": "My partner is open to feedback without defensiveness.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q18",
+      "type": "single",
+      "text": "I am open to feedback without defensiveness.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q19",
+      "type": "single",
+      "text": "We talk about difficult topics without it becoming unsafe.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q20",
+      "type": "single",
+      "text": "How often do you feel “on the same team”?",
+      "options": [
+        {
+          "value": "almost_never",
+          "label": "Almost never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q21",
+      "type": "single",
+      "text": "Quality time together (non‑sexual) is currently:",
+      "options": [
+        {
+          "value": "almost_none",
+          "label": "Almost none"
+        },
+        {
+          "value": "low",
+          "label": "Low"
+        },
+        {
+          "value": "adequate",
+          "label": "Adequate"
+        },
+        {
+          "value": "high",
+          "label": "High"
+        },
+        {
+          "value": "excellent",
+          "label": "Excellent"
+        }
+      ]
+    },
+    {
+      "id": "Q22",
+      "type": "single",
+      "text": "Shared goals/alignment (life direction) are:",
+      "options": [
+        {
+          "value": "very_low",
+          "label": "Very low"
+        },
+        {
+          "value": "low",
+          "label": "Low"
+        },
+        {
+          "value": "mixed",
+          "label": "Mixed"
+        },
+        {
+          "value": "high",
+          "label": "High"
+        },
+        {
+          "value": "very_high",
+          "label": "Very high"
+        }
+      ]
+    },
+    {
+      "id": "Q23",
+      "type": "single",
+      "text": "I feel my needs are taken seriously in this relationship.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q24",
+      "type": "single",
+      "text": "My partner feels their needs are taken seriously in this relationship.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q25",
+      "type": "single",
+      "text": "Stress level in day‑to‑day life is:",
+      "options": [
+        {
+          "value": "low",
+          "label": "Low"
+        },
+        {
+          "value": "medium",
+          "label": "Medium"
+        },
+        {
+          "value": "high",
+          "label": "High"
+        },
+        {
+          "value": "extreme",
+          "label": "Extreme"
+        }
+      ]
+    },
+    {
+      "id": "Q26",
+      "type": "single",
+      "text": "Money stress is affecting the relationship.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q27",
+      "type": "single",
+      "text": "Division of chores/mental load feels fair.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q28",
+      "type": "single",
+      "text": "My partner’s reliability affects my attraction.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q29",
+      "type": "single",
+      "text": "My partner’s self‑care (sleep/health/hygiene) affects my attraction.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q30",
+      "type": "single",
+      "text": "We regularly show non‑sexual affection (touch/hugs/warmth).",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "daily",
+          "label": "Daily"
+        }
+      ]
+    },
+    {
+      "id": "Q31",
+      "type": "single",
+      "text": "We have fun together (laughing/play/shared joy).",
+      "options": [
+        {
+          "value": "almost_never",
+          "label": "Almost never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "very_often",
+          "label": "Very often"
+        }
+      ]
+    },
+    {
+      "id": "Q32",
+      "type": "multi",
+      "text": "Which life areas are currently straining the relationship? (choose up to 3)",
+      "options": [
+        {
+          "value": "time_pressure",
+          "label": "Time pressure/workload"
+        },
+        {
+          "value": "money",
+          "label": "Money"
+        },
+        {
+          "value": "family",
+          "label": "Family/parenting"
+        },
+        {
+          "value": "health",
+          "label": "Health"
+        },
+        {
+          "value": "mental_load",
+          "label": "Mental load/chores"
+        },
+        {
+          "value": "trust",
+          "label": "Trust"
+        },
+        {
+          "value": "communication",
+          "label": "Communication"
+        },
+        {
+          "value": "sexual_mismatch",
+          "label": "Sexual mismatch"
+        },
+        {
+          "value": "other",
+          "label": "Other"
+        }
+      ]
+    },
+    {
+      "id": "Q33",
+      "type": "single",
+      "text": "How often do you feel you “manage” your partner’s emotions?",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q34",
+      "type": "single",
+      "text": "How often does your partner feel they “manage” your emotions?",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q35",
+      "type": "single",
+      "text": "Resentment in daily life spills into intimacy.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q36",
+      "type": "single",
+      "text": "When stress is high, we still protect our connection (check-ins, kindness).",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q37",
+      "type": "single",
+      "text": "My partner’s ambition/drive affects attraction.",
+      "options": [
+        {
+          "value": "reduces",
+          "label": "Reduces"
+        },
+        {
+          "value": "no_change",
+          "label": "No change"
+        },
+        {
+          "value": "increases",
+          "label": "Increases"
+        },
+        {
+          "value": "not_applicable",
+          "label": "Not applicable"
+        }
+      ]
+    },
+    {
+      "id": "Q38",
+      "type": "single",
+      "text": "My partner’s confidence affects attraction.",
+      "options": [
+        {
+          "value": "reduces",
+          "label": "Reduces"
+        },
+        {
+          "value": "no_change",
+          "label": "No change"
+        },
+        {
+          "value": "increases",
+          "label": "Increases"
+        },
+        {
+          "value": "varies",
+          "label": "Varies"
+        }
+      ]
+    },
+    {
+      "id": "Q39",
+      "type": "single",
+      "text": "I feel supported by my partner in daily life.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q40",
+      "type": "single",
+      "text": "Overall satisfaction with your sexual connection with your partner:",
+      "options": [
+        {
+          "value": "very_low",
+          "label": "Very low"
+        },
+        {
+          "value": "low",
+          "label": "Low"
+        },
+        {
+          "value": "mixed",
+          "label": "Mixed"
+        },
+        {
+          "value": "high",
+          "label": "High"
+        },
+        {
+          "value": "very_high",
+          "label": "Very high"
+        }
+      ]
+    },
+    {
+      "id": "Q41",
+      "type": "single",
+      "text": "Intimacy with my partner feels emotionally connecting.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q42",
+      "type": "single",
+      "text": "Intimacy with my partner feels routine/repetitive.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q43",
+      "type": "single",
+      "text": "I feel genuinely desired by my partner.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q44",
+      "type": "single",
+      "text": "My partner understands what I like and responds to feedback.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q45",
+      "type": "single",
+      "text": "I feel comfortable asking for what I want.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q46",
+      "type": "single",
+      "text": "My libido lately is:",
+      "options": [
+        {
+          "value": "very_low",
+          "label": "Very low"
+        },
+        {
+          "value": "low",
+          "label": "Low"
+        },
+        {
+          "value": "medium",
+          "label": "Medium"
+        },
+        {
+          "value": "high",
+          "label": "High"
+        },
+        {
+          "value": "very_high",
+          "label": "Very high"
+        }
+      ]
+    },
+    {
+      "id": "Q47",
+      "type": "single",
+      "text": "Frequency of partnered intimacy with your partner is:",
+      "options": [
+        {
+          "value": "very_low",
+          "label": "Very low"
+        },
+        {
+          "value": "low",
+          "label": "Low"
+        },
+        {
+          "value": "moderate",
+          "label": "Moderate"
+        },
+        {
+          "value": "high",
+          "label": "High"
+        },
+        {
+          "value": "varies",
+          "label": "Varies"
+        }
+      ]
+    },
+    {
+      "id": "Q48",
+      "type": "single",
+      "text": "I avoid intimacy because I expect it won’t meet my needs.",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q49",
+      "type": "single",
+      "text": "I avoid intimacy because I feel emotionally disconnected.",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q50",
+      "type": "single",
+      "text": "I avoid intimacy because I feel pressured or obligated.",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q51",
+      "type": "single",
+      "text": "When I want intimacy, I usually want it with my partner.",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q52",
+      "type": "single",
+      "text": "How often do you initiate intimacy with your partner?",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "more_than_partner",
+          "label": "More than partner"
+        }
+      ]
+    },
+    {
+      "id": "Q53",
+      "type": "single",
+      "text": "How often does your partner initiate intimacy?",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "more_than_me",
+          "label": "More than me"
+        }
+      ]
+    },
+    {
+      "id": "Q54",
+      "type": "multi",
+      "text": "What tends to increase your desire for your partner? (choose up to 3)",
+      "options": [
+        {
+          "value": "emotional_connection",
+          "label": "Emotional connection"
+        },
+        {
+          "value": "romance_effort",
+          "label": "Romance/effort"
+        },
+        {
+          "value": "confidence",
+          "label": "Partner confidence"
+        },
+        {
+          "value": "kind_assertive",
+          "label": "Kind/assertive energy"
+        },
+        {
+          "value": "novelty",
+          "label": "Novelty/variety"
+        },
+        {
+          "value": "low_stress",
+          "label": "Low stress/more rest"
+        },
+        {
+          "value": "feeling_desired",
+          "label": "Feeling desired"
+        },
+        {
+          "value": "quality_time",
+          "label": "Quality time"
+        },
+        {
+          "value": "other",
+          "label": "Other"
+        }
+      ]
+    },
+    {
+      "id": "Q55",
+      "type": "multi",
+      "text": "What tends to reduce your desire for your partner? (choose up to 3)",
+      "options": [
+        {
+          "value": "resentment",
+          "label": "Resentment/irritation"
+        },
+        {
+          "value": "poor_communication",
+          "label": "Poor communication"
+        },
+        {
+          "value": "pressure",
+          "label": "Pressure/obligation"
+        },
+        {
+          "value": "low_effort",
+          "label": "Low effort"
+        },
+        {
+          "value": "stress",
+          "label": "Stress/fatigue"
+        },
+        {
+          "value": "trust_issues",
+          "label": "Trust issues"
+        },
+        {
+          "value": "routine",
+          "label": "Too routine"
+        },
+        {
+          "value": "self_image",
+          "label": "Self-image/body confidence"
+        },
+        {
+          "value": "other",
+          "label": "Other"
+        }
+      ]
+    },
+    {
+      "id": "Q56",
+      "type": "single",
+      "text": "Sexual conversations with your partner are:",
+      "options": [
+        {
+          "value": "easy",
+          "label": "Easy"
+        },
+        {
+          "value": "mostly_ok",
+          "label": "Mostly OK"
+        },
+        {
+          "value": "awkward",
+          "label": "Awkward"
+        },
+        {
+          "value": "tense",
+          "label": "Tense/unsafe"
+        },
+        {
+          "value": "avoid",
+          "label": "We avoid"
+        }
+      ]
+    },
+    {
+      "id": "Q57",
+      "type": "single",
+      "text": "My partner worries they are “not enough” for me.",
+      "options": [
+        {
+          "value": "not_at_all",
+          "label": "Not at all"
+        },
+        {
+          "value": "a_little",
+          "label": "A little"
+        },
+        {
+          "value": "moderately",
+          "label": "Moderately"
+        },
+        {
+          "value": "a_lot",
+          "label": "A lot"
+        },
+        {
+          "value": "unsure",
+          "label": "Unsure"
+        }
+      ]
+    },
+    {
+      "id": "Q58",
+      "type": "single",
+      "text": "I worry I’m asking too much of my partner.",
+      "options": [
+        {
+          "value": "not_at_all",
+          "label": "Not at all"
+        },
+        {
+          "value": "a_little",
+          "label": "A little"
+        },
+        {
+          "value": "moderately",
+          "label": "Moderately"
+        },
+        {
+          "value": "a_lot",
+          "label": "A lot"
+        },
+        {
+          "value": "unsure",
+          "label": "Unsure"
+        }
+      ]
+    },
+    {
+      "id": "Q59",
+      "type": "single",
+      "text": "We can discuss mismatched desire without blaming.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q60",
+      "type": "single",
+      "text": "We can discuss insecurity kindly.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q61",
+      "type": "single",
+      "text": "How often do you choose solo pleasure instead of partnered intimacy?",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q62",
+      "type": "multi",
+      "text": "When you choose solo pleasure, it’s usually because… (choose up to 2)",
+      "options": [
+        {
+          "value": "genuinely_horny",
+          "label": "I’m genuinely horny"
+        },
+        {
+          "value": "stress_relief",
+          "label": "Stress relief"
+        },
+        {
+          "value": "sleep_help",
+          "label": "Sleep help"
+        },
+        {
+          "value": "boredom",
+          "label": "Boredom"
+        },
+        {
+          "value": "prefer_solo",
+          "label": "I prefer it to partnered intimacy"
+        },
+        {
+          "value": "partner_unavailable",
+          "label": "Partner isn’t available"
+        },
+        {
+          "value": "avoid_disappointment",
+          "label": "Avoiding disappointment"
+        },
+        {
+          "value": "replay_fantasy",
+          "label": "Replaying a fantasy"
+        },
+        {
+          "value": "other",
+          "label": "Other"
+        }
+      ]
+    },
+    {
+      "id": "Q63",
+      "type": "single",
+      "text": "How long have you been exploring this dynamic?",
+      "options": [
+        {
+          "value": "under_3m",
+          "label": "Under 3 months"
+        },
+        {
+          "value": "3_12m",
+          "label": "3–12 months"
+        },
+        {
+          "value": "1_3y",
+          "label": "1–3 years"
+        },
+        {
+          "value": "3_7y",
+          "label": "3–7 years"
+        },
+        {
+          "value": "7_plus",
+          "label": "7+ years"
+        }
+      ]
+    },
+    {
+      "id": "Q64",
+      "type": "multi",
+      "text": "How did the dynamic begin? (choose up to 2)",
+      "options": [
+        {
+          "value": "mutual_fantasy",
+          "label": "Mutual fantasy"
+        },
+        {
+          "value": "partner_initiated",
+          "label": "Partner initiated"
+        },
+        {
+          "value": "i_initiated",
+          "label": "I initiated"
+        },
+        {
+          "value": "erotic_influence",
+          "label": "Influenced by erotic content"
+        },
+        {
+          "value": "open_evolved",
+          "label": "Open relationship evolved into it"
+        },
+        {
+          "value": "rough_patch",
+          "label": "Started during a rough patch"
+        },
+        {
+          "value": "other",
+          "label": "Other"
+        }
+      ]
+    },
+    {
+      "id": "Q65",
+      "type": "multi",
+      "text": "Your main motivations (choose up to 3)",
+      "options": [
+        {
+          "value": "novelty",
+          "label": "Novelty/variety"
+        },
+        {
+          "value": "validation",
+          "label": "Feeling desired/validated"
+        },
+        {
+          "value": "power_exchange",
+          "label": "Power exchange/roles"
+        },
+        {
+          "value": "bonding",
+          "label": "Bonding/shared fantasy"
+        },
+        {
+          "value": "freedom",
+          "label": "Freedom/autonomy"
+        },
+        {
+          "value": "self_discovery",
+          "label": "Self-discovery"
+        },
+        {
+          "value": "thrill",
+          "label": "Thrill/edge"
+        },
+        {
+          "value": "meet_partner",
+          "label": "Mainly to meet partner’s desire"
+        },
+        {
+          "value": "other",
+          "label": "Other"
+        }
+      ]
+    },
+    {
+      "id": "Q66",
+      "type": "multi",
+      "text": "What do you believe your partner’s main motivations are? (choose up to 3)",
+      "options": [
+        {
+          "value": "fantasy_arousal",
+          "label": "Fantasy/arousal"
+        },
+        {
+          "value": "devotion",
+          "label": "Devotion/service"
+        },
+        {
+          "value": "processing_jealousy",
+          "label": "Processing jealousy"
+        },
+        {
+          "value": "submission",
+          "label": "Submission/letting go"
+        },
+        {
+          "value": "status_pride",
+          "label": "Status/pride"
+        },
+        {
+          "value": "fear_loss",
+          "label": "Fear of losing you"
+        },
+        {
+          "value": "repair_attempt",
+          "label": "Relationship repair attempt"
+        },
+        {
+          "value": "not_sure",
+          "label": "Not sure"
+        }
+      ]
+    },
+    {
+      "id": "Q67",
+      "type": "single",
+      "text": "Overall, the dynamic has:",
+      "options": [
+        {
+          "value": "strengthened",
+          "label": "Strengthened us"
+        },
+        {
+          "value": "mixed",
+          "label": "Mixed effects"
+        },
+        {
+          "value": "weakened",
+          "label": "Weakened us"
+        },
+        {
+          "value": "too_early",
+          "label": "Too early to tell"
+        }
+      ]
+    },
+    {
+      "id": "Q68",
+      "type": "single",
+      "text": "How structured is your dynamic (rules, routines, check-ins)?",
+      "options": [
+        {
+          "value": "very_structured",
+          "label": "Very structured"
+        },
+        {
+          "value": "some",
+          "label": "Some structure"
+        },
+        {
+          "value": "loose",
+          "label": "Loose"
+        },
+        {
+          "value": "chaotic",
+          "label": "Chaotic"
+        }
+      ]
+    },
+    {
+      "id": "Q69",
+      "type": "single",
+      "text": "Rules feel mutually agreed (not one-sided).",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q70",
+      "type": "single",
+      "text": "We do a pre-check-in before play (limits, mood, needs).",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q71",
+      "type": "single",
+      "text": "We do a debrief after play (feelings, what worked, what didn’t).",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q72",
+      "type": "multi",
+      "text": "What outcomes are you hoping for? (choose up to 3)",
+      "options": [
+        {
+          "value": "more_desire",
+          "label": "More desire/energy"
+        },
+        {
+          "value": "more_connection",
+          "label": "More connection"
+        },
+        {
+          "value": "more_confidence",
+          "label": "More confidence"
+        },
+        {
+          "value": "less_insecurity",
+          "label": "Less insecurity/jealousy"
+        },
+        {
+          "value": "better_comms",
+          "label": "Better communication"
+        },
+        {
+          "value": "more_autonomy",
+          "label": "More autonomy"
+        },
+        {
+          "value": "repair",
+          "label": "Repair/strengthen relationship"
+        },
+        {
+          "value": "other",
+          "label": "Other"
+        }
+      ]
+    },
+    {
+      "id": "Q73",
+      "type": "single",
+      "text": "If the dynamic paused for 3 months, the relationship would:",
+      "options": [
+        {
+          "value": "improve",
+          "label": "Improve"
+        },
+        {
+          "value": "same",
+          "label": "Stay about the same"
+        },
+        {
+          "value": "worsen",
+          "label": "Worsen"
+        },
+        {
+          "value": "unsure",
+          "label": "Unsure"
+        }
+      ]
+    },
+    {
+      "id": "Q74",
+      "type": "multi",
+      "text": "When you feel most turned on, it’s usually driven by… (choose up to 3)",
+      "options": [
+        {
+          "value": "feeling_desired",
+          "label": "Feeling intensely desired"
+        },
+        {
+          "value": "emotional_safety",
+          "label": "Emotional safety/connection"
+        },
+        {
+          "value": "novelty",
+          "label": "Novelty/variety"
+        },
+        {
+          "value": "power",
+          "label": "Power exchange (control/surrender)"
+        },
+        {
+          "value": "attention",
+          "label": "Focused attention/admirers"
+        },
+        {
+          "value": "taboo_edge",
+          "label": "Taboo/edge (consensual)"
+        },
+        {
+          "value": "status",
+          "label": "Status/being chosen"
+        },
+        {
+          "value": "competence",
+          "label": "Competence/confidence"
+        },
+        {
+          "value": "other",
+          "label": "Other"
+        }
+      ]
+    },
+    {
+      "id": "Q75",
+      "type": "multi",
+      "text": "Your strongest turn-ons tend to be… (choose up to 3)",
+      "options": [
+        {
+          "value": "confidence",
+          "label": "Confidence"
+        },
+        {
+          "value": "dominance",
+          "label": "Dominance/leadership energy"
+        },
+        {
+          "value": "playful_teasing",
+          "label": "Playful teasing"
+        },
+        {
+          "value": "kind_assertive",
+          "label": "Kind but assertive"
+        },
+        {
+          "value": "romance",
+          "label": "Romance"
+        },
+        {
+          "value": "mystery",
+          "label": "Mystery/unpredictability"
+        },
+        {
+          "value": "other",
+          "label": "Other"
+        }
+      ]
+    },
+    {
+      "id": "Q76",
+      "type": "multi",
+      "text": "Your strongest turn-offs tend to be… (choose up to 3)",
+      "options": [
+        {
+          "value": "neediness",
+          "label": "Neediness"
+        },
+        {
+          "value": "passivity",
+          "label": "Passivity"
+        },
+        {
+          "value": "self_pity",
+          "label": "Self-pity"
+        },
+        {
+          "value": "disrespect",
+          "label": "Disrespect"
+        },
+        {
+          "value": "poor_hygiene",
+          "label": "Poor hygiene"
+        },
+        {
+          "value": "low_effort",
+          "label": "Low effort"
+        },
+        {
+          "value": "other",
+          "label": "Other"
+        }
+      ]
+    },
+    {
+      "id": "Q77",
+      "type": "single",
+      "text": "How clear are you about what reliably turns you on?",
+      "options": [
+        {
+          "value": "not_clear",
+          "label": "Not clear"
+        },
+        {
+          "value": "somewhat",
+          "label": "Somewhat"
+        },
+        {
+          "value": "clear",
+          "label": "Clear"
+        },
+        {
+          "value": "very_clear",
+          "label": "Very clear"
+        }
+      ]
+    },
+    {
+      "id": "Q78",
+      "type": "single",
+      "text": "How important is novelty for your desire long-term?",
+      "options": [
+        {
+          "value": "low",
+          "label": "Low"
+        },
+        {
+          "value": "medium",
+          "label": "Medium"
+        },
+        {
+          "value": "high",
+          "label": "High"
+        },
+        {
+          "value": "very_high",
+          "label": "Very high"
+        }
+      ]
+    },
+    {
+      "id": "Q79",
+      "type": "single",
+      "text": "How important is emotional connection for your desire?",
+      "options": [
+        {
+          "value": "low",
+          "label": "Low"
+        },
+        {
+          "value": "medium",
+          "label": "Medium"
+        },
+        {
+          "value": "high",
+          "label": "High"
+        },
+        {
+          "value": "very_high",
+          "label": "Very high"
+        }
+      ]
+    },
+    {
+      "id": "Q80",
+      "type": "multi",
+      "text": "What kinds of fantasy frames arouse you most? (choose up to 2)",
+      "options": [
+        {
+          "value": "voyeur",
+          "label": "Voyeur/observing"
+        },
+        {
+          "value": "exhibition",
+          "label": "Being observed/desired"
+        },
+        {
+          "value": "roleplay",
+          "label": "Roleplay"
+        },
+        {
+          "value": "power_exchange",
+          "label": "Power exchange"
+        },
+        {
+          "value": "group_energy",
+          "label": "Group energy"
+        },
+        {
+          "value": "romantic",
+          "label": "Romantic/intimate"
+        },
+        {
+          "value": "forbidden",
+          "label": "Forbidden/taboo (consensual)"
+        },
+        {
+          "value": "dont_know",
+          "label": "Not sure"
+        }
+      ]
+    },
+    {
+      "id": "Q81",
+      "type": "single",
+      "text": "Do you feel any shame about your turn-ons?",
+      "options": [
+        {
+          "value": "none",
+          "label": "None"
+        },
+        {
+          "value": "some",
+          "label": "Some"
+        },
+        {
+          "value": "a_lot",
+          "label": "A lot"
+        },
+        {
+          "value": "prefer_not",
+          "label": "Prefer not to say"
+        }
+      ]
+    },
+    {
+      "id": "Q82",
+      "type": "single",
+      "text": "You feel free to be honest about your desires with your partner.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q83",
+      "type": "single",
+      "text": "Your partner can hear your desires without taking it personally.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q84",
+      "type": "single",
+      "text": "Your desire tends to be:",
+      "options": [
+        {
+          "value": "spontaneous",
+          "label": "Spontaneous"
+        },
+        {
+          "value": "responsive",
+          "label": "Responsive (needs conditions)"
+        },
+        {
+          "value": "mix",
+          "label": "Mix"
+        },
+        {
+          "value": "unsure",
+          "label": "Unsure"
+        }
+      ]
+    },
+    {
+      "id": "Q85",
+      "type": "single",
+      "text": "Do you prefer imagining scenarios vs watching content?",
+      "options": [
+        {
+          "value": "imagine",
+          "label": "Imagining"
+        },
+        {
+          "value": "watching",
+          "label": "Watching"
+        },
+        {
+          "value": "mix",
+          "label": "Mix"
+        },
+        {
+          "value": "neither",
+          "label": "Neither"
+        }
+      ]
+    },
+    {
+      "id": "Q86",
+      "type": "single",
+      "text": "After an encounter, desire for intimacy with your partner usually:",
+      "options": [
+        {
+          "value": "increases",
+          "label": "Increases"
+        },
+        {
+          "value": "stays_same",
+          "label": "Stays the same"
+        },
+        {
+          "value": "decreases",
+          "label": "Decreases"
+        },
+        {
+          "value": "varies",
+          "label": "Varies"
+        },
+        {
+          "value": "not_applicable",
+          "label": "Not applicable"
+        }
+      ]
+    },
+    {
+      "id": "Q87",
+      "type": "single",
+      "text": "If intimacy happens after, it’s usually for:",
+      "options": [
+        {
+          "value": "connection",
+          "label": "Connection/reassurance"
+        },
+        {
+          "value": "arousal_spillover",
+          "label": "Arousal spillover"
+        },
+        {
+          "value": "partner_needs",
+          "label": "To meet partner’s needs"
+        },
+        {
+          "value": "duty",
+          "label": "Duty/obligation"
+        },
+        {
+          "value": "avoid_conflict",
+          "label": "To avoid conflict"
+        },
+        {
+          "value": "not_applicable",
+          "label": "Not applicable"
+        }
+      ]
+    },
+    {
+      "id": "Q88",
+      "type": "single",
+      "text": "If you avoid intimacy after, the main reason is:",
+      "options": [
+        {
+          "value": "tired",
+          "label": "Tired/overstimulated"
+        },
+        {
+          "value": "emotional",
+          "label": "Emotionally off"
+        },
+        {
+          "value": "comparison_loop",
+          "label": "Worried about letdown"
+        },
+        {
+          "value": "resentment",
+          "label": "Resentment/irritation"
+        },
+        {
+          "value": "need_space",
+          "label": "Need space"
+        },
+        {
+          "value": "not_applicable",
+          "label": "Not applicable"
+        }
+      ]
+    },
+    {
+      "id": "Q89",
+      "type": "single",
+      "text": "How long does ‘arousal carryover’ typically last?",
+      "options": [
+        {
+          "value": "none",
+          "label": "None"
+        },
+        {
+          "value": "hours",
+          "label": "A few hours"
+        },
+        {
+          "value": "1_day",
+          "label": "About a day"
+        },
+        {
+          "value": "2_3_days",
+          "label": "2–3 days"
+        },
+        {
+          "value": "varies",
+          "label": "Varies"
+        }
+      ]
+    },
+    {
+      "id": "Q90",
+      "type": "single",
+      "text": "How often does post-encounter intimacy lead to conflict later?",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q91",
+      "type": "single",
+      "text": "Your partner expects post-encounter intimacy.",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "always",
+          "label": "Always"
+        },
+        {
+          "value": "not_sure",
+          "label": "Not sure"
+        }
+      ]
+    },
+    {
+      "id": "Q92",
+      "type": "single",
+      "text": "You feel free to decline post-encounter intimacy without consequences.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q93",
+      "type": "single",
+      "text": "The days after an encounter, your partner is usually:",
+      "options": [
+        {
+          "value": "secure",
+          "label": "Secure"
+        },
+        {
+          "value": "sensitive",
+          "label": "Sensitive"
+        },
+        {
+          "value": "withdrawn",
+          "label": "Withdrawn"
+        },
+        {
+          "value": "irritable",
+          "label": "Irritable"
+        },
+        {
+          "value": "varies",
+          "label": "Varies"
+        }
+      ]
+    },
+    {
+      "id": "Q94",
+      "type": "single",
+      "text": "The days after an encounter, you are usually:",
+      "options": [
+        {
+          "value": "secure",
+          "label": "Secure"
+        },
+        {
+          "value": "sensitive",
+          "label": "Sensitive"
+        },
+        {
+          "value": "withdrawn",
+          "label": "Withdrawn"
+        },
+        {
+          "value": "irritable",
+          "label": "Irritable"
+        },
+        {
+          "value": "varies",
+          "label": "Varies"
+        }
+      ]
+    },
+    {
+      "id": "Q95",
+      "type": "single",
+      "text": "Do you prefer a planned ‘reconnection ritual’ after encounters?",
+      "options": [
+        {
+          "value": "yes",
+          "label": "Yes"
+        },
+        {
+          "value": "no",
+          "label": "No"
+        },
+        {
+          "value": "maybe",
+          "label": "Maybe"
+        },
+        {
+          "value": "not_applicable",
+          "label": "Not applicable"
+        }
+      ]
+    },
+    {
+      "id": "Q96",
+      "type": "single",
+      "text": "Post-encounter reconnection improves your bond overall.",
+      "options": [
+        {
+          "value": "no",
+          "label": "No"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "yes",
+          "label": "Yes"
+        },
+        {
+          "value": "not_sure",
+          "label": "Not sure"
+        },
+        {
+          "value": "not_applicable",
+          "label": "Not applicable"
+        }
+      ]
+    },
+    {
+      "id": "Q97",
+      "type": "single",
+      "text": "Your partner feels reassured by post-encounter reconnection.",
+      "options": [
+        {
+          "value": "no",
+          "label": "No"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "yes",
+          "label": "Yes"
+        },
+        {
+          "value": "not_sure",
+          "label": "Not sure"
+        },
+        {
+          "value": "not_applicable",
+          "label": "Not applicable"
+        }
+      ]
+    },
+    {
+      "id": "Q98",
+      "type": "single",
+      "text": "During encounters, you are most focused on:",
+      "options": [
+        {
+          "value": "your_experience",
+          "label": "Your experience"
+        },
+        {
+          "value": "partner_state",
+          "label": "Partner’s emotional state"
+        },
+        {
+          "value": "both",
+          "label": "Both"
+        },
+        {
+          "value": "varies",
+          "label": "Varies"
+        }
+      ]
+    },
+    {
+      "id": "Q99",
+      "type": "single",
+      "text": "How often do you check in on your partner during encounters (as agreed)?",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q100",
+      "type": "single",
+      "text": "How often do you feel you’re ‘performing’ for your partner during encounters?",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q101",
+      "type": "single",
+      "text": "How often do you suppress your enjoyment to protect feelings?",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q102",
+      "type": "single",
+      "text": "After encounters, you feel proud of how you handled your partner’s emotions.",
+      "options": [
+        {
+          "value": "no",
+          "label": "No"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "yes",
+          "label": "Yes"
+        },
+        {
+          "value": "unsure",
+          "label": "Unsure"
+        }
+      ]
+    },
+    {
+      "id": "Q103",
+      "type": "single",
+      "text": "Do you prefer your partner to be present?",
+      "options": [
+        {
+          "value": "yes",
+          "label": "Yes"
+        },
+        {
+          "value": "no",
+          "label": "No"
+        },
+        {
+          "value": "depends",
+          "label": "Depends"
+        },
+        {
+          "value": "not_applicable",
+          "label": "Not applicable"
+        }
+      ]
+    },
+    {
+      "id": "Q104",
+      "type": "single",
+      "text": "Your partner’s role is clear and agreed before encounters.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q105",
+      "type": "single",
+      "text": "Boundary reminders mid‑encounter are accepted without defensiveness.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q106",
+      "type": "single",
+      "text": "After encounters, your partner is able to self-regulate (not spiral).",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q107",
+      "type": "single",
+      "text": "After encounters, you are able to self-regulate (not spiral).",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q108",
+      "type": "single",
+      "text": "In general, your pleasure during partnered intimacy with your primary partner is:",
+      "options": [
+        {
+          "value": "very_low",
+          "label": "Very low"
+        },
+        {
+          "value": "low",
+          "label": "Low"
+        },
+        {
+          "value": "mixed",
+          "label": "Mixed"
+        },
+        {
+          "value": "high",
+          "label": "High"
+        },
+        {
+          "value": "very_high",
+          "label": "Very high"
+        }
+      ]
+    },
+    {
+      "id": "Q109",
+      "type": "single",
+      "text": "In general, your pleasure during encounters with others is:",
+      "options": [
+        {
+          "value": "very_low",
+          "label": "Very low"
+        },
+        {
+          "value": "low",
+          "label": "Low"
+        },
+        {
+          "value": "mixed",
+          "label": "Mixed"
+        },
+        {
+          "value": "high",
+          "label": "High"
+        },
+        {
+          "value": "very_high",
+          "label": "Very high"
+        },
+        {
+          "value": "not_applicable",
+          "label": "Not applicable"
+        }
+      ]
+    },
+    {
+      "id": "Q110",
+      "type": "single",
+      "text": "Compared to your partner, encounters with others are typically:",
+      "options": [
+        {
+          "value": "much_less",
+          "label": "Much less satisfying"
+        },
+        {
+          "value": "slightly_less",
+          "label": "Slightly less"
+        },
+        {
+          "value": "about_same",
+          "label": "About the same"
+        },
+        {
+          "value": "slightly_more",
+          "label": "Slightly more"
+        },
+        {
+          "value": "much_more",
+          "label": "Much more"
+        },
+        {
+          "value": "not_applicable",
+          "label": "Not applicable"
+        }
+      ]
+    },
+    {
+      "id": "Q111",
+      "type": "single",
+      "text": "Do you keep your pleasure descriptions vague to avoid comparison?",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q112",
+      "type": "single",
+      "text": "When your partner asks for comparison, you feel:",
+      "options": [
+        {
+          "value": "comfortable",
+          "label": "Comfortable"
+        },
+        {
+          "value": "uneasy",
+          "label": "Uneasy"
+        },
+        {
+          "value": "pressured",
+          "label": "Pressured"
+        },
+        {
+          "value": "annoyed",
+          "label": "Annoyed"
+        },
+        {
+          "value": "avoid",
+          "label": "I avoid"
+        }
+      ]
+    },
+    {
+      "id": "Q113",
+      "type": "single",
+      "text": "You fear brutal honesty would destabilise your partner.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q114",
+      "type": "single",
+      "text": "You fear too much softness/vagueness would feel like denial.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q115",
+      "type": "single",
+      "text": "Ideal honesty level for your relationship is:",
+      "options": [
+        {
+          "value": "minimal",
+          "label": "Minimal"
+        },
+        {
+          "value": "balanced",
+          "label": "Balanced"
+        },
+        {
+          "value": "high_transparency",
+          "label": "High transparency"
+        },
+        {
+          "value": "depends",
+          "label": "Depends"
+        }
+      ]
+    },
+    {
+      "id": "Q116",
+      "type": "multi",
+      "text": "When selecting partners/experiences, what matters most? (choose up to 3)",
+      "options": [
+        {
+          "value": "attraction",
+          "label": "Attraction"
+        },
+        {
+          "value": "chemistry",
+          "label": "Chemistry"
+        },
+        {
+          "value": "confidence",
+          "label": "Confidence"
+        },
+        {
+          "value": "respect",
+          "label": "Respect for boundaries"
+        },
+        {
+          "value": "discretion",
+          "label": "Discretion"
+        },
+        {
+          "value": "reliability",
+          "label": "Reliability"
+        },
+        {
+          "value": "experience",
+          "label": "Experience"
+        },
+        {
+          "value": "status",
+          "label": "Status/presence"
+        },
+        {
+          "value": "other",
+          "label": "Other"
+        }
+      ]
+    },
+    {
+      "id": "Q117",
+      "type": "single",
+      "text": "How important is physical attractiveness to you in this context?",
+      "options": [
+        {
+          "value": "low",
+          "label": "Low"
+        },
+        {
+          "value": "medium",
+          "label": "Medium"
+        },
+        {
+          "value": "high",
+          "label": "High"
+        },
+        {
+          "value": "very_high",
+          "label": "Very high"
+        }
+      ]
+    },
+    {
+      "id": "Q118",
+      "type": "single",
+      "text": "Do you have a consistent ‘type’ you gravitate toward?",
+      "options": [
+        {
+          "value": "no",
+          "label": "No"
+        },
+        {
+          "value": "somewhat",
+          "label": "Somewhat"
+        },
+        {
+          "value": "yes",
+          "label": "Yes"
+        },
+        {
+          "value": "unsure",
+          "label": "Unsure"
+        }
+      ]
+    },
+    {
+      "id": "Q119",
+      "type": "single",
+      "text": "How often do you choose someone mainly to fit your partner’s fantasy?",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q120",
+      "type": "single",
+      "text": "How often do you choose someone mainly for your own desire?",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q121",
+      "type": "single",
+      "text": "How satisfied are you with the quality of partners chosen so far?",
+      "options": [
+        {
+          "value": "very_low",
+          "label": "Very low"
+        },
+        {
+          "value": "low",
+          "label": "Low"
+        },
+        {
+          "value": "mixed",
+          "label": "Mixed"
+        },
+        {
+          "value": "high",
+          "label": "High"
+        },
+        {
+          "value": "very_high",
+          "label": "Very high"
+        },
+        {
+          "value": "not_applicable",
+          "label": "Not applicable"
+        }
+      ]
+    },
+    {
+      "id": "Q122",
+      "type": "single",
+      "text": "Have you ever accepted a partner you weren’t comfortable with?",
+      "options": [
+        {
+          "value": "no",
+          "label": "No"
+        },
+        {
+          "value": "yes_once",
+          "label": "Yes, once"
+        },
+        {
+          "value": "yes_more",
+          "label": "Yes, more than once"
+        },
+        {
+          "value": "prefer_not",
+          "label": "Prefer not to say"
+        }
+      ]
+    },
+    {
+      "id": "Q123",
+      "type": "single",
+      "text": "Do you prefer planned vs spontaneous encounters?",
+      "options": [
+        {
+          "value": "planned",
+          "label": "Planned"
+        },
+        {
+          "value": "spontaneous",
+          "label": "Spontaneous"
+        },
+        {
+          "value": "mix",
+          "label": "Mix"
+        },
+        {
+          "value": "not_applicable",
+          "label": "Not applicable"
+        }
+      ]
+    },
+    {
+      "id": "Q124",
+      "type": "single",
+      "text": "Do you prefer privacy/discretion high or low?",
+      "options": [
+        {
+          "value": "very_high",
+          "label": "Very high"
+        },
+        {
+          "value": "high",
+          "label": "High"
+        },
+        {
+          "value": "medium",
+          "label": "Medium"
+        },
+        {
+          "value": "low",
+          "label": "Low"
+        }
+      ]
+    },
+    {
+      "id": "Q125",
+      "type": "single",
+      "text": "You feel confident screening for safety and respect.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q126",
+      "type": "single",
+      "text": "How likely are you to develop feelings for a third party?",
+      "options": [
+        {
+          "value": "very_unlikely",
+          "label": "Very unlikely"
+        },
+        {
+          "value": "unlikely",
+          "label": "Unlikely"
+        },
+        {
+          "value": "possible",
+          "label": "Possible"
+        },
+        {
+          "value": "likely",
+          "label": "Likely"
+        },
+        {
+          "value": "not_sure",
+          "label": "Not sure"
+        }
+      ]
+    },
+    {
+      "id": "Q127",
+      "type": "single",
+      "text": "Have you ever felt emotionally pulled toward a third party?",
+      "options": [
+        {
+          "value": "no",
+          "label": "No"
+        },
+        {
+          "value": "yes_once",
+          "label": "Yes, once"
+        },
+        {
+          "value": "yes_more",
+          "label": "Yes, multiple"
+        },
+        {
+          "value": "not_applicable",
+          "label": "Not applicable"
+        }
+      ]
+    },
+    {
+      "id": "Q128",
+      "type": "single",
+      "text": "If you notice attachment forming, you act early to protect the relationship.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q129",
+      "type": "single",
+      "text": "Do you maintain clear emotional boundaries with third parties?",
+      "options": [
+        {
+          "value": "yes",
+          "label": "Yes"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "no",
+          "label": "No"
+        },
+        {
+          "value": "not_applicable",
+          "label": "Not applicable"
+        }
+      ]
+    },
+    {
+      "id": "Q130",
+      "type": "single",
+      "text": "The biggest attachment risk for you is:",
+      "options": [
+        {
+          "value": "validation",
+          "label": "Validation/attention"
+        },
+        {
+          "value": "chemistry",
+          "label": "Chemistry/connection"
+        },
+        {
+          "value": "seen",
+          "label": "Feeling deeply seen"
+        },
+        {
+          "value": "routine",
+          "label": "Routine contact"
+        },
+        {
+          "value": "not_sure",
+          "label": "Not sure"
+        }
+      ]
+    },
+    {
+      "id": "Q131",
+      "type": "single",
+      "text": "How often do you hide emotional closeness with a third party from your partner?",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q132",
+      "type": "single",
+      "text": "How often does your partner accuse you of hiding feelings?",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q133",
+      "type": "single",
+      "text": "If a third party tried to undermine your relationship, you would:",
+      "options": [
+        {
+          "value": "cut_off",
+          "label": "Cut off"
+        },
+        {
+          "value": "set_boundary",
+          "label": "Set boundary"
+        },
+        {
+          "value": "tell_partner",
+          "label": "Tell partner immediately"
+        },
+        {
+          "value": "not_sure",
+          "label": "Not sure"
+        }
+      ]
+    },
+    {
+      "id": "Q134",
+      "type": "single",
+      "text": "Do you fear your partner leaving if you connect deeply with someone else?",
+      "options": [
+        {
+          "value": "no",
+          "label": "No"
+        },
+        {
+          "value": "maybe",
+          "label": "Maybe"
+        },
+        {
+          "value": "yes",
+          "label": "Yes"
+        }
+      ]
+    },
+    {
+      "id": "Q135",
+      "type": "single",
+      "text": "Do you fear you’ll stay even if unhappy because the dynamic is exciting?",
+      "options": [
+        {
+          "value": "no",
+          "label": "No"
+        },
+        {
+          "value": "maybe",
+          "label": "Maybe"
+        },
+        {
+          "value": "yes",
+          "label": "Yes"
+        }
+      ]
+    },
+    {
+      "id": "Q136",
+      "type": "single",
+      "text": "How aligned are you and your partner on the ‘no feelings’ expectation?",
+      "options": [
+        {
+          "value": "not_aligned",
+          "label": "Not aligned"
+        },
+        {
+          "value": "somewhat",
+          "label": "Somewhat"
+        },
+        {
+          "value": "mostly",
+          "label": "Mostly"
+        },
+        {
+          "value": "fully",
+          "label": "Fully"
+        },
+        {
+          "value": "not_applicable",
+          "label": "Not applicable"
+        }
+      ]
+    },
+    {
+      "id": "Q137",
+      "type": "single",
+      "text": "Your partner is secure enough to handle you having a favourite person.",
+      "options": [
+        {
+          "value": "no",
+          "label": "No"
+        },
+        {
+          "value": "somewhat",
+          "label": "Somewhat"
+        },
+        {
+          "value": "yes",
+          "label": "Yes"
+        },
+        {
+          "value": "unsure",
+          "label": "Unsure"
+        }
+      ]
+    },
+    {
+      "id": "Q138",
+      "type": "single",
+      "text": "How central is power exchange to your dynamic?",
+      "options": [
+        {
+          "value": "not_central",
+          "label": "Not central"
+        },
+        {
+          "value": "somewhat",
+          "label": "Somewhat"
+        },
+        {
+          "value": "central",
+          "label": "Central"
+        },
+        {
+          "value": "dominant",
+          "label": "Dominant theme"
+        }
+      ]
+    },
+    {
+      "id": "Q139",
+      "type": "single",
+      "text": "Your preferred power style is:",
+      "options": [
+        {
+          "value": "gentle",
+          "label": "Gentle/soft"
+        },
+        {
+          "value": "playful",
+          "label": "Playful"
+        },
+        {
+          "value": "intense",
+          "label": "Intense"
+        },
+        {
+          "value": "varies",
+          "label": "Varies"
+        },
+        {
+          "value": "not_sure",
+          "label": "Not sure"
+        }
+      ]
+    },
+    {
+      "id": "Q140",
+      "type": "single",
+      "text": "Teasing stays respectful and agreed.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q141",
+      "type": "single",
+      "text": "How often do jokes/teasing cross into ‘cutting’ territory?",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q142",
+      "type": "single",
+      "text": "How often do you withhold affection/sex/information to control outcomes?",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q143",
+      "type": "single",
+      "text": "How often does your partner withhold to control outcomes?",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q144",
+      "type": "single",
+      "text": "Do you feel the dynamic is used to “test” your partner?",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        }
+      ]
+    },
+    {
+      "id": "Q145",
+      "type": "single",
+      "text": "Do you feel the dynamic is used to “test” you?",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        }
+      ]
+    },
+    {
+      "id": "Q146",
+      "type": "single",
+      "text": "When insecurity shows up, your instinct is to:",
+      "options": [
+        {
+          "value": "soothe",
+          "label": "Soothe"
+        },
+        {
+          "value": "push",
+          "label": "Push/escalate"
+        },
+        {
+          "value": "withdraw",
+          "label": "Withdraw"
+        },
+        {
+          "value": "argue",
+          "label": "Argue"
+        },
+        {
+          "value": "varies",
+          "label": "Varies"
+        }
+      ]
+    },
+    {
+      "id": "Q147",
+      "type": "single",
+      "text": "When insecurity shows up, your partner’s instinct is to:",
+      "options": [
+        {
+          "value": "soothe",
+          "label": "Soothe"
+        },
+        {
+          "value": "push",
+          "label": "Push/escalate"
+        },
+        {
+          "value": "withdraw",
+          "label": "Withdraw"
+        },
+        {
+          "value": "argue",
+          "label": "Argue"
+        },
+        {
+          "value": "varies",
+          "label": "Varies"
+        }
+      ]
+    },
+    {
+      "id": "Q148",
+      "type": "single",
+      "text": "I often attribute low desire to tiredness/stress, even when deeper issues exist.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q149",
+      "type": "single",
+      "text": "When I say ‘I’m tired’, the real driver is often:",
+      "options": [
+        {
+          "value": "actually_tired",
+          "label": "Actually tired"
+        },
+        {
+          "value": "emotional",
+          "label": "Emotionally disconnected"
+        },
+        {
+          "value": "expect_disappoint",
+          "label": "Expect disappointment"
+        },
+        {
+          "value": "resentment",
+          "label": "Resentment"
+        },
+        {
+          "value": "pressure",
+          "label": "Pressure/obligation"
+        },
+        {
+          "value": "varies",
+          "label": "Varies"
+        }
+      ]
+    },
+    {
+      "id": "Q150",
+      "type": "single",
+      "text": "I use scheduling/conditions as a way to avoid difficult conversations.",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q151",
+      "type": "single",
+      "text": "My partner uses scheduling/conditions as a way to avoid difficult conversations.",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q152",
+      "type": "single",
+      "text": "I minimise issues to keep peace.",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q153",
+      "type": "single",
+      "text": "My partner minimises issues to keep peace.",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q154",
+      "type": "single",
+      "text": "I can admit when I’m rationalising rather than telling the truth.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q155",
+      "type": "single",
+      "text": "My partner can admit when they’re rationalising rather than telling the truth.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q156",
+      "type": "single",
+      "text": "Avoidance patterns are discussed openly between us.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q157",
+      "type": "single",
+      "text": "If I was fully honest, I believe my partner would respond:",
+      "options": [
+        {
+          "value": "mature",
+          "label": "Maturely"
+        },
+        {
+          "value": "hurt_but_ok",
+          "label": "Hurt but workable"
+        },
+        {
+          "value": "spiral",
+          "label": "Spiral/obsess"
+        },
+        {
+          "value": "anger",
+          "label": "Anger/retaliation"
+        },
+        {
+          "value": "not_sure",
+          "label": "Not sure"
+        }
+      ]
+    },
+    {
+      "id": "Q158",
+      "type": "single",
+      "text": "I value honesty over comfort (even when it’s awkward).",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q159",
+      "type": "single",
+      "text": "I value comfort over honesty (to avoid upsetting my partner).",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q160",
+      "type": "single",
+      "text": "I keep details vague primarily to protect my partner.",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q161",
+      "type": "single",
+      "text": "I keep details vague primarily to maintain control.",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q162",
+      "type": "single",
+      "text": "I feel guilty when I tell a partial truth.",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q163",
+      "type": "single",
+      "text": "I feel justified telling a partial truth if it prevents spiralling.",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q164",
+      "type": "single",
+      "text": "My partner prefers full transparency.",
+      "options": [
+        {
+          "value": "no",
+          "label": "No"
+        },
+        {
+          "value": "somewhat",
+          "label": "Somewhat"
+        },
+        {
+          "value": "yes",
+          "label": "Yes"
+        },
+        {
+          "value": "unsure",
+          "label": "Unsure"
+        }
+      ]
+    },
+    {
+      "id": "Q165",
+      "type": "single",
+      "text": "My partner handles full transparency well.",
+      "options": [
+        {
+          "value": "no",
+          "label": "No"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "yes",
+          "label": "Yes"
+        },
+        {
+          "value": "unsure",
+          "label": "Unsure"
+        }
+      ]
+    },
+    {
+      "id": "Q166",
+      "type": "single",
+      "text": "When my partner is distressed, I change facts to calm them.",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q167",
+      "type": "single",
+      "text": "When my partner is distressed, I hold firm to facts and set boundaries.",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q168",
+      "type": "single",
+      "text": "We have agreed ‘what we share’ rules and follow them consistently.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q169",
+      "type": "single",
+      "text": "We have ‘what we share’ rules but we break them under emotion.",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q170",
+      "type": "single",
+      "text": "Male–male elements are part of my fantasy/arousal pattern.",
+      "options": [
+        {
+          "value": "no",
+          "label": "No"
+        },
+        {
+          "value": "mild",
+          "label": "Mild"
+        },
+        {
+          "value": "moderate",
+          "label": "Moderate"
+        },
+        {
+          "value": "strong",
+          "label": "Strong"
+        }
+      ]
+    },
+    {
+      "id": "Q171",
+      "type": "single",
+      "text": "My partner is genuinely curious about male–male elements.",
+      "options": [
+        {
+          "value": "no",
+          "label": "No"
+        },
+        {
+          "value": "maybe",
+          "label": "Maybe"
+        },
+        {
+          "value": "yes",
+          "label": "Yes"
+        },
+        {
+          "value": "unsure",
+          "label": "Unsure"
+        }
+      ]
+    },
+    {
+      "id": "Q172",
+      "type": "single",
+      "text": "If my partner declined, I would accept it without pressure.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q173",
+      "type": "single",
+      "text": "I have used teasing or jokes to push this topic.",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q174",
+      "type": "single",
+      "text": "I have raised this topic at times my partner was vulnerable (stressed, insecure).",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q175",
+      "type": "single",
+      "text": "We have explicit consent rules for any male–male elements.",
+      "options": [
+        {
+          "value": "yes",
+          "label": "Yes"
+        },
+        {
+          "value": "somewhat",
+          "label": "Somewhat"
+        },
+        {
+          "value": "no",
+          "label": "No"
+        },
+        {
+          "value": "not_applicable",
+          "label": "Not applicable"
+        }
+      ]
+    },
+    {
+      "id": "Q176",
+      "type": "single",
+      "text": "The main appeal (for you) is:",
+      "options": [
+        {
+          "value": "power_dynamic",
+          "label": "Power dynamic"
+        },
+        {
+          "value": "voyeur",
+          "label": "Voyeur/seeing it"
+        },
+        {
+          "value": "novelty",
+          "label": "Novelty/taboo"
+        },
+        {
+          "value": "partner_growth",
+          "label": "Partner growth/expansion"
+        },
+        {
+          "value": "not_sure",
+          "label": "Not sure"
+        }
+      ]
+    },
+    {
+      "id": "Q177",
+      "type": "single",
+      "text": "The main risk (for your relationship) is:",
+      "options": [
+        {
+          "value": "shame",
+          "label": "Shame/identity shame"
+        },
+        {
+          "value": "coercion",
+          "label": "Coercion/pressure"
+        },
+        {
+          "value": "jealousy",
+          "label": "Jealousy/resentment"
+        },
+        {
+          "value": "trust",
+          "label": "Trust breakdown"
+        },
+        {
+          "value": "not_sure",
+          "label": "Not sure"
+        }
+      ]
+    },
+    {
+      "id": "Q178",
+      "type": "single",
+      "text": "Discussion of this topic between you is:",
+      "options": [
+        {
+          "value": "safe",
+          "label": "Safe/respectful"
+        },
+        {
+          "value": "awkward",
+          "label": "Awkward"
+        },
+        {
+          "value": "tense",
+          "label": "Tense"
+        },
+        {
+          "value": "avoid",
+          "label": "Avoided"
+        }
+      ]
+    },
+    {
+      "id": "Q179",
+      "type": "single",
+      "text": "Mismatch on this topic is manageable without resentment.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q180",
+      "type": "single",
+      "text": "Your partner’s main struggle tends to be:",
+      "options": [
+        {
+          "value": "jealousy",
+          "label": "Jealousy"
+        },
+        {
+          "value": "inferiority",
+          "label": "Inferiority/not enough"
+        },
+        {
+          "value": "rumination",
+          "label": "Rumination/obsession"
+        },
+        {
+          "value": "fear_loss",
+          "label": "Fear of losing you"
+        },
+        {
+          "value": "not_sure",
+          "label": "Not sure"
+        }
+      ]
+    },
+    {
+      "id": "Q181",
+      "type": "single",
+      "text": "Your partner compares themselves to others frequently.",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        },
+        {
+          "value": "almost_always",
+          "label": "Almost always"
+        }
+      ]
+    },
+    {
+      "id": "Q182",
+      "type": "single",
+      "text": "Your partner seeks reassurance in ways that calm them long-term.",
+      "options": [
+        {
+          "value": "no",
+          "label": "No"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "yes",
+          "label": "Yes"
+        },
+        {
+          "value": "unsure",
+          "label": "Unsure"
+        }
+      ]
+    },
+    {
+      "id": "Q183",
+      "type": "single",
+      "text": "Your partner seeks reassurance in ways that fuel their rumination.",
+      "options": [
+        {
+          "value": "no",
+          "label": "No"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "yes",
+          "label": "Yes"
+        },
+        {
+          "value": "unsure",
+          "label": "Unsure"
+        }
+      ]
+    },
+    {
+      "id": "Q184",
+      "type": "single",
+      "text": "Your partner uses the dynamic to punish themselves emotionally.",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        }
+      ]
+    },
+    {
+      "id": "Q185",
+      "type": "single",
+      "text": "Your partner uses the dynamic to feel pride/status.",
+      "options": [
+        {
+          "value": "never",
+          "label": "Never"
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        },
+        {
+          "value": "sometimes",
+          "label": "Sometimes"
+        },
+        {
+          "value": "often",
+          "label": "Often"
+        }
+      ]
+    },
+    {
+      "id": "Q186",
+      "type": "single",
+      "text": "Your partner’s boundaries are clear and consistent.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q187",
+      "type": "single",
+      "text": "Your partner can say ‘I don’t want this’ without fear of losing you.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q188",
+      "type": "single",
+      "text": "You worry your partner is participating mainly out of fear of losing you.",
+      "options": [
+        {
+          "value": "no",
+          "label": "No"
+        },
+        {
+          "value": "maybe",
+          "label": "Maybe"
+        },
+        {
+          "value": "yes",
+          "label": "Yes"
+        }
+      ]
+    },
+    {
+      "id": "Q189",
+      "type": "single",
+      "text": "Your partner takes responsibility for working on their insecurity.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q190",
+      "type": "single",
+      "text": "Your preferred long-term trajectory is:",
+      "options": [
+        {
+          "value": "occasional",
+          "label": "Occasional/rare"
+        },
+        {
+          "value": "steady",
+          "label": "Steady/structured"
+        },
+        {
+          "value": "increase",
+          "label": "Increase over time"
+        },
+        {
+          "value": "unsure",
+          "label": "Unsure"
+        }
+      ]
+    },
+    {
+      "id": "Q191",
+      "type": "single",
+      "text": "If the dynamic intensified, your relationship foundation is strong enough to hold it.",
+      "options": [
+        {
+          "value": "no",
+          "label": "No"
+        },
+        {
+          "value": "maybe",
+          "label": "Maybe"
+        },
+        {
+          "value": "yes",
+          "label": "Yes"
+        },
+        {
+          "value": "unsure",
+          "label": "Unsure"
+        }
+      ]
+    },
+    {
+      "id": "Q192",
+      "type": "single",
+      "text": "What would make you pause the dynamic immediately?",
+      "options": [
+        {
+          "value": "boundary_cross",
+          "label": "Boundary crossing"
+        },
+        {
+          "value": "emotional_harm",
+          "label": "Emotional harm/spirals"
+        },
+        {
+          "value": "trust_break",
+          "label": "Trust break/lying"
+        },
+        {
+          "value": "health_risk",
+          "label": "Health risk"
+        },
+        {
+          "value": "attachment",
+          "label": "Attachment forming"
+        },
+        {
+          "value": "exposure",
+          "label": "Exposure/stigma risk"
+        },
+        {
+          "value": "other",
+          "label": "Other"
+        }
+      ]
+    },
+    {
+      "id": "Q193",
+      "type": "single",
+      "text": "What would make you end the dynamic permanently?",
+      "options": [
+        {
+          "value": "coercion",
+          "label": "Coercion/pressure"
+        },
+        {
+          "value": "ongoing_lies",
+          "label": "Ongoing lies"
+        },
+        {
+          "value": "partner_decline",
+          "label": "Partner decline"
+        },
+        {
+          "value": "my_decline",
+          "label": "My decline"
+        },
+        {
+          "value": "relationship_break",
+          "label": "Relationship breakdown"
+        },
+        {
+          "value": "other",
+          "label": "Other"
+        }
+      ]
+    },
+    {
+      "id": "Q194",
+      "type": "single",
+      "text": "Right now, your relationship needs more:",
+      "options": [
+        {
+          "value": "stability",
+          "label": "Stability"
+        },
+        {
+          "value": "desire",
+          "label": "Desire/energy"
+        },
+        {
+          "value": "trust",
+          "label": "Trust"
+        },
+        {
+          "value": "communication",
+          "label": "Communication"
+        },
+        {
+          "value": "boundaries",
+          "label": "Boundaries"
+        },
+        {
+          "value": "fun",
+          "label": "Fun/joy"
+        },
+        {
+          "value": "not_sure",
+          "label": "Not sure"
+        }
+      ]
+    },
+    {
+      "id": "Q195",
+      "type": "single",
+      "text": "If you increased honesty tomorrow, the likely outcome is:",
+      "options": [
+        {
+          "value": "better",
+          "label": "Better alignment"
+        },
+        {
+          "value": "hard_but_good",
+          "label": "Hard but healthy"
+        },
+        {
+          "value": "fight",
+          "label": "Big fight"
+        },
+        {
+          "value": "withdrawal",
+          "label": "Withdrawal/coldness"
+        },
+        {
+          "value": "not_sure",
+          "label": "Not sure"
+        }
+      ]
+    },
+    {
+      "id": "Q196",
+      "type": "single",
+      "text": "If you reduced honesty tomorrow, the likely outcome is:",
+      "options": [
+        {
+          "value": "calmer_short",
+          "label": "Calmer short-term"
+        },
+        {
+          "value": "anxiety",
+          "label": "More anxiety/rumination"
+        },
+        {
+          "value": "resentment",
+          "label": "More resentment"
+        },
+        {
+          "value": "distance",
+          "label": "More distance"
+        },
+        {
+          "value": "not_sure",
+          "label": "Not sure"
+        }
+      ]
+    },
+    {
+      "id": "Q197",
+      "type": "single",
+      "text": "You believe your partner can handle reality without being destabilised.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q198",
+      "type": "single",
+      "text": "You believe you can handle your partner’s reactions without over-functioning.",
+      "options": [
+        {
+          "value": "strongly_disagree",
+          "label": "Strongly disagree"
+        },
+        {
+          "value": "disagree",
+          "label": "Disagree"
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral"
+        },
+        {
+          "value": "agree",
+          "label": "Agree"
+        },
+        {
+          "value": "strongly_agree",
+          "label": "Strongly agree"
+        }
+      ]
+    },
+    {
+      "id": "Q199",
+      "type": "single",
+      "text": "Would you prefer a brief results summary or a detailed one?",
+      "options": [
+        {
+          "value": "brief",
+          "label": "Brief"
+        },
+        {
+          "value": "detailed",
+          "label": "Detailed"
+        }
+      ]
+    },
+    {
+      "id": "Q200",
+      "type": "single",
+      "text": "Would you like a tailored summary focused on communication, boundaries, pacing, and emotional safety (based on your answers)?",
+      "options": [
+        {
+          "value": "yes",
+          "label": "Yes"
+        },
+        {
+          "value": "no",
+          "label": "No"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "S1",
+      "title": "Survey",
+      "questionIds": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4",
+        "Q5",
+        "Q6",
+        "Q7",
+        "Q8",
+        "Q9",
+        "Q10",
+        "Q11",
+        "Q12",
+        "Q13",
+        "Q14",
+        "Q15",
+        "Q16",
+        "Q17",
+        "Q18",
+        "Q19",
+        "Q20",
+        "Q21",
+        "Q22",
+        "Q23",
+        "Q24",
+        "Q25",
+        "Q26",
+        "Q27",
+        "Q28",
+        "Q29",
+        "Q30",
+        "Q31",
+        "Q32",
+        "Q33",
+        "Q34",
+        "Q35",
+        "Q36",
+        "Q37",
+        "Q38",
+        "Q39",
+        "Q40",
+        "Q41",
+        "Q42",
+        "Q43",
+        "Q44",
+        "Q45",
+        "Q46",
+        "Q47",
+        "Q48",
+        "Q49",
+        "Q50",
+        "Q51",
+        "Q52",
+        "Q53",
+        "Q54",
+        "Q55",
+        "Q56",
+        "Q57",
+        "Q58",
+        "Q59",
+        "Q60",
+        "Q61",
+        "Q62",
+        "Q63",
+        "Q64",
+        "Q65",
+        "Q66",
+        "Q67",
+        "Q68",
+        "Q69",
+        "Q70",
+        "Q71",
+        "Q72",
+        "Q73",
+        "Q74",
+        "Q75",
+        "Q76",
+        "Q77",
+        "Q78",
+        "Q79",
+        "Q80",
+        "Q81",
+        "Q82",
+        "Q83",
+        "Q84",
+        "Q85",
+        "Q86",
+        "Q87",
+        "Q88",
+        "Q89",
+        "Q90",
+        "Q91",
+        "Q92",
+        "Q93",
+        "Q94",
+        "Q95",
+        "Q96",
+        "Q97",
+        "Q98",
+        "Q99",
+        "Q100",
+        "Q101",
+        "Q102",
+        "Q103",
+        "Q104",
+        "Q105",
+        "Q106",
+        "Q107",
+        "Q108",
+        "Q109",
+        "Q110",
+        "Q111",
+        "Q112",
+        "Q113",
+        "Q114",
+        "Q115",
+        "Q116",
+        "Q117",
+        "Q118",
+        "Q119",
+        "Q120",
+        "Q121",
+        "Q122",
+        "Q123",
+        "Q124",
+        "Q125",
+        "Q126",
+        "Q127",
+        "Q128",
+        "Q129",
+        "Q130",
+        "Q131",
+        "Q132",
+        "Q133",
+        "Q134",
+        "Q135",
+        "Q136",
+        "Q137",
+        "Q138",
+        "Q139",
+        "Q140",
+        "Q141",
+        "Q142",
+        "Q143",
+        "Q144",
+        "Q145",
+        "Q146",
+        "Q147",
+        "Q148",
+        "Q149",
+        "Q150",
+        "Q151",
+        "Q152",
+        "Q153",
+        "Q154",
+        "Q155",
+        "Q156",
+        "Q157",
+        "Q158",
+        "Q159",
+        "Q160",
+        "Q161",
+        "Q162",
+        "Q163",
+        "Q164",
+        "Q165",
+        "Q166",
+        "Q167",
+        "Q168",
+        "Q169",
+        "Q170",
+        "Q171",
+        "Q172",
+        "Q173",
+        "Q174",
+        "Q175",
+        "Q176",
+        "Q177",
+        "Q178",
+        "Q179",
+        "Q180",
+        "Q181",
+        "Q182",
+        "Q183",
+        "Q184",
+        "Q185",
+        "Q186",
+        "Q187",
+        "Q188",
+        "Q189",
+        "Q190",
+        "Q191",
+        "Q192",
+        "Q193",
+        "Q194",
+        "Q195",
+        "Q196",
+        "Q197",
+        "Q198",
+        "Q199",
+        "Q200"
+      ]
+    }
+  ]
+}
